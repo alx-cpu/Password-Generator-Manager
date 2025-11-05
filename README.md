@@ -63,6 +63,7 @@ run password_generator_app.exe
 - The stored password will be displayed 
 - If no password exists for the given credentials, an **error message** will appear
 
+[Click to watch the demo](app_record.mp4)
 ## Dependencies
 
 - Python == 3.9.12
