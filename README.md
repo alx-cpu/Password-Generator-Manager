@@ -63,7 +63,8 @@ run password_generator_app.exe
 - The stored password will be displayed 
 - If no password exists for the given credentials, an **error message** will appear
 
-[Click to watch the demo](app_record.mp4)
+![app_record-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/7871f7f9-8906-40b2-800a-b80d5109a72d)
+
 ## Dependencies
 
 - Python == 3.9.12
